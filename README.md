@@ -6,10 +6,10 @@ This project is a minimal blueprint mod example for `EnderLilies`, which can be 
 
 The main assets include two items:
 
-- Hook Resource (Entry Point): `/Game/_Zenith/UI/Achievement/WBP_AchievementNotificationScreen`
-  - A `UserWidget` that serves as the mod loading entry point, completely rewritten from scratch with the following content: Event Tick → Create Widget(WBP_HelloWorld, PC0) → Add to Viewport.
+- Hook Asset (Entry Point): `/Game/_Zenith/UI/Achievement/WBP_AchievementNotificationScreen`
+  - A `UserWidget` repurposed here as the Mod entry point. It was overwritten from scratch, containing the following logic: `Event Tick` → `AddHelloWorldToViewport` (a function responsible for adding the HelloWorld widget to the viewport).
 - Display Widget: `/Game/Mod/WBP_HelloWorld`
-  - A simple `UserWidget` containing a `Text` element displaying "Hello World", horizontally centered and aligned to the top.
+  - A simple `UserWidget` containing a `Text` element displaying "HelloWorld", horizontally centered and aligned to the top.
 
 ## Requirements
 - Windows 10 or higher

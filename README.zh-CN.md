@@ -7,9 +7,9 @@
 主要资产包含两项：
 
 - Hook 资源（入口点）：`/Game/_Zenith/UI/Achievement/WBP_AchievementNotificationScreen`
-  - 一个 `UserWidget`，但在这里作为 Mod 加载入口，被从 0 开始覆写，内容为：Event Tick → Create Widget(WBP_HelloWorld, PC0) → Add to Viewport（添加到视口）。
+  - 一个 `UserWidget`，但在这里作为 Mod 加载入口，被从 0 开始覆写，内容为：`Event Tick` → `AddHelloWorldToViewport`（一个函数，作用是将 HelloWorld 添加到视口）。
 - 显示控件：`/Game/Mod/WBP_HelloWorld`
-  - 一个简单的 `UserWidget`，包含一个显示 "Hello World" 的 `Text` 文本，水平居中，顶部对齐。
+  - 一个简单的 `UserWidget`，包含一个显示 "HelloWorld" 的 `Text` 文本，水平居中，顶部对齐。
 
 ## 环境要求
 - Windows 10 或更高版本
@@ -51,4 +51,4 @@ set "UEPATH=C:\Program Files\Epic Games\UE_4.26"
 把项目目录下输出的 `HelloWorld_Mod 文件夹` 复制到你的 `Steam\steamapps\common\ENDER LILIES\EnderLilies\Content\Paks\` 游戏路径下。
 
 ### 4. 运行游戏
-打开游戏进入某个存档后，游戏窗口内顶部中央显示 `Hello World`，即表示成功。
+打开游戏进入某个存档后，游戏窗口内顶部中央显示 `HelloWorld`，即表示成功。
